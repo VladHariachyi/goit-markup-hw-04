@@ -10,11 +10,12 @@
 .features-section .feature .feature__image-container {
   display: flex;
   justify-content: center;
+  align-items: center;
   margin-bottom: 8px;
-  padding: 24px 0;
+  height: 112px;
   width: 100%;
   background-color: var(--cloud-bg);
-  border: 1px solid var(--slate-color);
+  border: 1px solid var(--light-slate-color);
   border-radius: 4px;
 }
 

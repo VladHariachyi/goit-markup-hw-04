@@ -30,14 +30,15 @@
 .page-footer .social-media__title {
   color: var(--white-color);
   margin-bottom: 16px;
+  font-weight: 500;
 }
 
 .page-footer .social-networks {
   gap: 16px;
 }
 
-.page-footer .social-networks .social-network__item:hover,
-.page-footer .social-networks .social-network__item:focus,
-.page-footer .social-networks .social-network__item:active {
+.page-footer .social-networks .social-network__link:hover,
+.page-footer .social-networks .social-network__link:focus,
+.page-footer .social-networks .social-network__link:active {
   background-color: var(--green-color);
 }
